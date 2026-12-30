@@ -8,7 +8,7 @@ against the truth. No real data, product names or results are used.
 | # | Case | The trap | What fixes it |
 |---|---|---|---|
 | 1 | [Did the new recommender win, or just fill empty slots?](01-read-more-recommendations/) | The hit-rate metric favours the legacy rule; filtering on list length conditions on a post-treatment variable | A strict exposure-and-attribution metric; stratifying on a pre-treatment article property |
-| 2 | Price test: does a higher price hurt retention? *(in progress)* | Retention is only observed for payers, and price changes who pays | ITT on revenue per exposed user; Lee bounds for payer retention |
+| 2 | [Does a higher price hurt retention?](02-price-test/) | Retention exists only for payers, and price changes who pays; IV fixes non-compliance, not selection | Keep every viewer in the sample: subscribers and revenue per viewer (ITT); argue the direction of the bias in the payer comparison |
 
 Each case folder has `simulate.py` (the DGP), `analysis.py` (a [marimo](https://marimo.io)
 notebook that also runs as a script), the figures and a write-up.
